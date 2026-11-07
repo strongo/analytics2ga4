@@ -2,6 +2,7 @@ package analytics2ga4
 
 import (
 	"context"
+	"encoding/json/v2"
 	"errors"
 	"fmt"
 	"net/http"
@@ -174,7 +175,7 @@ func TestSend_Errors(t *testing.T) {
 
 	// 1. jsonMarshal error
 	origMarshal := jsonMarshal
-	jsonMarshal = func(v any) ([]byte, error) {
+	jsonMarshal = func(v any, opts ...json.Options) ([]byte, error) {
 		return nil, errors.New("marshal failure")
 	}
 	errMarshal := s.send(context.Background(), resolvedClient{}, ga4Payload{})
