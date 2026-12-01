@@ -3,6 +3,7 @@ package analytics2ga4
 import (
 	"bytes"
 	"context"
+	jsonv1 "encoding/json"
 	"encoding/json/v2"
 	"errors"
 	"fmt"
@@ -302,7 +303,9 @@ func (s *sender) sendBatch(ctx context.Context, clientID string, batch *pendingB
 	return errors.Join(errs...)
 }
 
-var jsonMarshal = json.Marshal
+var jsonMarshal = func(v any) ([]byte, error) {
+	return json.Marshal(v, jsonv1.DefaultOptionsV1())
+}
 
 // send posts a ga4Payload to one GA4 property.
 func (s *sender) send(ctx context.Context, c resolvedClient, payload ga4Payload) error {
