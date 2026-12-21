@@ -1,4 +1,4 @@
-github.com/strongo/analytics v0.2.16 h1:Rx84/a5Z6JRP4V0zER9NNTubgmPmsYqDkLhCEbqBoIk=
-github.com/strongo/analytics v0.2.16/go.mod h1:/yn3X1wOe28ggXURijM4gpudgn4S3r3noqiwCbHohk0=
-github.com/strongo/logus v0.4.10 h1:OldDBPaluH2P+X+8k7CUxrF1RRt0MvR8DBrKELdEdcc=
-github.com/strongo/logus v0.4.10/go.mod h1:m34juQCRv76Rq9gHbdmkzTg5aBGdy1MjX6vvYSrF654=
+github.com/strongo/analytics v0.2.17 h1:g1vT9SAYCIyAzyRNjj99IdUwOeYJHyc7+89cVp5mdY8=
+github.com/strongo/analytics v0.2.17/go.mod h1:XTFm+LSQJSa8Lf/jSR5PxLCD0uDyhTSvHG/mVrZ9WTw=
+github.com/strongo/logus v0.4.11 h1:YNa7w7gEuk+MFu3315iQxapaw2iRsSlANnRNoHyPPls=
+github.com/strongo/logus v0.4.11/go.mod h1:m34juQCRv76Rq9gHbdmkzTg5aBGdy1MjX6vvYSrF654=
