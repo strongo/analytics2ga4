@@ -4,6 +4,6 @@ go 1.27.0
 
 toolchain go1.27.5
 
-require github.com/strongo/analytics v0.2.17
+require github.com/strongo/analytics v0.2.18
 
 require github.com/strongo/logus v0.4.11 // indirect
